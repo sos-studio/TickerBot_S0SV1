@@ -1,0 +1,19 @@
+{
+  "name": "tickerbot_s0sv1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "discord.js": "^14.21.0",
+    "node-fetch": "^3.3.2",
+    "quick.db": "^9.1.7",
+    "undici": "^7.16.0"
+  }
+}
